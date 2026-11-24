@@ -1,4 +1,4 @@
-# DADAs: Deployable Agent Development Architectures
+# DADAs: Deployable Agentic Design Architectures
 
 *Not to be confused with the other DADA, Defence Against the Dark Arts, the Hogwarts post so cursed that no professor lasts more than a year. These agents have to survive something scarier: hidden tests.* 🧙
 
