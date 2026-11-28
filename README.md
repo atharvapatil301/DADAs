@@ -9,7 +9,7 @@ LLM agent systems, each built on a different agent architecture, each deployed a
 | | Project | Architecture | What it shows |
 |---|---|---|---|
 | **DADA1** | [Trip Planner Agent](https://github.com/atharvapatil301/Trip-Planner-Agent) · [live demo](https://trip-planner-agent-ris7.onrender.com/) | Single tool-using agent with conversation memory | A trip planner that refuses to invent prices, opening hours or forecasts its APIs never returned. |
-| **DADA2** | [SEC Filings Agent]() · [live demo](https://sec-filings-agent-swmy.onrender.com/) | Agentic RAG graph with a decision-model router and diagnosis | A RAG agent that picks a retrieval strategy per question type, answering with about half the model calls and under a third of the time of a fixed escalation ladder. |
+| **DADA2** | [SEC Filings Agent](https://github.com/atharvapatil301/SEC-Filings-Agent) · [live demo](https://sec-filings-agent-swmy.onrender.com/) | Agentic RAG graph with a decision-model router and diagnosis | A RAG agent that picks a retrieval strategy per question type, answering with about half the model calls and under a third of the time of a fixed escalation ladder. |
 | **DADA3** | [Bug-Fixing Agent Team](https://github.com/atharvapatil301/Bug-Fixing-Team) · [live demo](https://bug-fixing-team-udfx.onrender.com/) | Multi-agent team: triage, parallel fixer–verifier pairs, sandboxed verification | A bug-fixing team tested against a single-agent baseline on hidden tests, where a docstring gate in code took the team's false claims to zero in a re-run. |
 
 ---
