@@ -15,21 +15,6 @@ LLM agent systems, each built on a different agent architecture, each deployed a
 
 ---
 
-## What each project is about
-
-### DADA1: Trip Planner Agent
-A conversational agent that plans and refines day trips from live weather, event and web-search data, then turns the conversation into a structured itinerary. Its tools report what they *don't* have, and the agent relays it: ambiguous city names, forecasts past 16 days, unpublished ticket prices, UTC vs. local-time date filters.
-
-### DADA2: SEC Filings Agent
-A retrieval-augmented agent over the 10-K filings of NVIDIA, AMD and Micron. These three companies describe the same risks in nearly the same words every year, which defeats plain similarity search. A decision model classifies each question, picks a retrieval strategy for it (metadata filter, multi-query fusion, reranking or hybrid BM25), and diagnoses whether the passages it found are enough.
-
-### DADA3: Bug-Fixing Agent Team
-A team of agents that works through a repository's open issues. Triage labels each issue, one fixer–verifier pair per bug works in parallel, and a sandboxed verifier that never sees the diff checks each fix. A controlled experiment against a single deep agent showed the verifier was only as good as the test it wrote. That finding led to a code-level gate that enforces the docstring specification.
-
-### DADA4: Cloud Security Agent
-An agent that investigates storage folders an employee has made public, and decides whether each one is safe to stay public. Approval is enforced in code, not in the prompt: the graph pauses with `interrupt()` before every action, every reply and every memory write, and cases survive restarts in Postgres. A 48-run experiment found memory made no measurable difference, but showed how the agent fails: it handled exposed folders correctly in only 1 of 24 runs, mostly by blocking whole projects the company's pages depend on. A live attack on the deployed app showed memory cutting both ways: a wrongly approved case taught the agent a prompt-injection trick, and one correction taught it the defence.
-
----
 
 ## Shared stack
 
